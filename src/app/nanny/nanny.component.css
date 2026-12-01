@@ -1,0 +1,53 @@
+img
+{
+    border:1px solid rgb(238, 238, 3);
+    border-radius:20px;
+    margin-left:220px;
+    Margin-top:30px;
+}
+
+.div1
+{
+    margin-top:50px;
+    margin-left:40px;
+    margin-right:40px;
+    font-size:18px;
+    color:rgb(147, 96, 34);
+}
+
+.feature
+{
+    font-weight:bold;
+    color:rgb(133, 1, 1);
+}
+
+.details
+{
+    margin-left:120px;
+    border-spacing:40px;
+    margin-bottom:40px;
+}
+
+.details td
+{
+    background-color: rgb(228, 208, 183);
+    font-size:17px;
+    border-radius:20px;
+    height:200px;
+    width:350px;
+    box-sizing: border-box;
+    padding:0 30px 20px 30px;
+}
+
+.details td:hover
+{
+    transform: rotate(-4deg);
+    box-shadow:10px 10px 10px rgb(160, 42, 42);
+}
+
+.details td p:first-child
+{
+    font-size:20px;
+    font-weight: bold;
+    color:rgb(160, 42, 42);
+}

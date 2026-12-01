@@ -1,0 +1,180 @@
+<div class="outerdiv">
+    <div>
+    <img src="caretaker.webp" alt="caretaker-image" height="300px" max-width="50%" >
+    </div>
+    <div>
+            Helping Parents to Raise future of the Nation      
+    </div>
+</div>
+
+<div class="about">
+    <a name="aboutus">
+        <div>
+        Nurturing Tomorrow
+     </div>
+    </a>
+     <div>
+        We,<span>The Little Steps family</span>, 
+        are providing one of the best caregivers in the industry.
+        Our <span>daycares</span> are fully complined with Indian child care guidelines.
+        They have well trained and  well knowledgable staff with 
+        sufficient experiance in childcare.
+        They keep child engaged in activities so that the overall 
+        child development speeds up.
+        Our <span>babysitters</span> are also trained to manage child 
+        24*7 with utmost care.
+        They have years of experiance with children.Their managing 
+        skills in the presence as well as in the absence of parents are comendable.
+        They keep parents connected with the child while keeping in mind
+        of parents working schedule.
+
+     </div>
+</div>
+
+<div class="card">
+    <a name="daycare">
+    <img src="daycare.jpg" alt="daycare" height="300px" width="423px;"/>
+    </a>
+    <ul>
+        <li>NO. of daycares are working with us to provide services to parents</li><p></p>
+        <li>These are authenticated and varified daycares with years of experiance</li><p></p>
+        <li>All the daycares have installed CCTV Cameras for recording</li><p></p>
+        <li>All the daycares have proper security measures to keep chidren safe</li><p></p>
+        <li>children of different age have age specific activities to play</li><p></p>
+        <li>All the daycares also provide AfterSchool care facility</li>
+    </ul>
+</div>
+
+<div class="card">
+    <a name="nanny">
+    <img src="nanny.webp" alt="nanny" height="300px" width="423px"/>
+    </a>
+    <ul>
+        <li>Our Babysitters are well trained and well qualified</li><p></p>
+        <li>The have years of experiance to handle child alone with efficiency</li><p></p>
+        <li>The also help child to stay emotionally connected with their parents </li><p></p>
+        <li>They do every work related to the child efficiently </li><p></p>
+        <li>They set age specific activities for your child so that child remain active throughout the day</li><p></p>
+        <li>Their background is completely varified so that trust building is easy</li>
+    </ul>
+</div>
+
+<a name="book">
+<div class="enquiry">
+<div class="enquiry-form">
+    <span>To Enquire about us / To Book our Services</span>
+     <form class="query" (ngSubmit)="onSubmit()">
+          <label for="pname">Parent Name:</label>
+          <input type="text" id="pname" name="pname" [(ngModel)]="pName" required/>
+          <label for="cname">Child Name:</label>
+          <input type="text" id="cname" name="cname" [(ngModel)]="cName" required/>
+          <label for="age">Child Age:</label>
+          <input type="number" id="age" name="age" min=.5 step=".5" max="10" [(ngModel)]="age" required/>
+          <label for="service">Required Service:</label>
+          <select id="service" name="service" [(ngModel)]="requiredService" required>
+               <option value="daycare">DayCare</option>
+               <option value="afterschool">AfterSchool Care</option>
+               <option value="nanny">Babysitter</option>
+          </select>
+          <label for="phone">Phone no.</label>
+          <input type="text" id="phone" name="phone" [(ngModel)]="phone" required/>
+          <label for="city">City:</label>
+          <select id="city" name="city" [(ngModel)]="city" required>
+             <option value="delhi">Delhi</option>
+             <option value="gurugram">Gurugram</option>
+             <option value="noida">Noida</option>
+          </select>
+          <label for="pin">PINCODE:</label>
+          <input type="text" id="pin" name="pin" [(ngModel)]="pin"required/>
+         <button type="submit">Enqiue Now</button>
+     </form>
+</div>
+</div>
+</a>
+
+<a name="job">
+<div class="work">
+<div class="workdiv">
+    <form (ngSubmit)="onSubmit2()">
+       <span>Work With Us</span>
+        <label for="dname">Daycare Name:</label>
+        <input type="text" id="dname" name="dname" [(ngModel)]="dName" required/>
+        <label for="experiance">Years of Experiance:</label>
+        <input type="text" id="experiance" name="experiance" [(ngModel)]="experiance" required/>
+        <label for="phone">Contact no:</label>
+        <input type="text" id="phone" name="phone" [(ngModel)]="contact" required/>
+        <label for="city">City:</label>
+        <select id="city" name="city" [(ngModel)]="dCity" required>
+            <option value="delhi">Delhi</option>
+            <option value="gurugram">Gurugram</option>
+            <option value="noida">Noida</option> 
+       </select>
+       <label for="pin">PINCODE:</label>
+       <input type="text" for="pin" name="pin" [(ngModel)]="dPin" required/>
+      <button type="submit">Submit</button>
+   </form>
+</div>
+</div>
+</a>
+
+    <table class="activities">
+    <tr>
+        <th>Activities for Children between 6M-3Y</th>  
+        <th>Activities for Children between 3Y-5Y</th>
+        <th>Activities for Children between 5Y-10Y</th>  
+    </tr>
+    <tr>
+        <td>
+            <ul> 
+                <li>
+                    We provide activities related to motorskills development
+                </li>
+                <li>
+                    Sensory Play Activities
+                </li>
+                <li>
+                    Basic writing skills
+                </li>
+                <li>
+                    PreSchool facility
+                </li>
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <li>
+                    After School Facility
+                </li>
+                <li>
+                    Painting and Drawing
+                </li>
+                <li>
+                    Outdoor Activities
+                </li>
+                <li>
+                    Indoor Memory Shrapening Games
+                </li>
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <li>
+                    Indoor Games Like Chess and Checkers
+                </li>
+                <li>
+                    After School Care Facility
+                </li>
+                <li>
+                    Mind Relaxing Activities Like Meditation and yoga
+                </li>
+                <li>
+                    Help in doing Homework
+                </li>
+            </ul>
+        </td>
+    </tr>
+</table>
+
+<div class="divback">
+<a  class="a" href="#back">Back to Top</a>
+</div>

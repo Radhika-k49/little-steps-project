@@ -1,0 +1,243 @@
+.outerdiv
+{
+    column-count:2;
+    column-gap:10%;
+    height:350px;
+    width:100%;
+    /* background-color: black; */
+}
+.outerdiv div:nth-child(2)
+{
+    font-size:60px;
+    padding-top:80px;
+    color:darkturquoise;
+}
+.outerdiv img
+{
+    border-radius:20px;
+    margin-top:50px;
+    margin-left:60px;
+}
+.about
+{
+    height:400px;
+    width:90%;
+    background-color: antiquewhite;
+    margin-left:60px;
+    margin-top:60px;
+}
+.about div:first-child
+{
+    /* background-color:aquamarine; */
+     font-size:40px;
+    text-align:center;
+    margin-left:310px;
+    margin-right: 310px;
+    margin-bottom: 80px;
+    position:relative;
+    top:50px;
+    color:rgb(93, 192, 192);
+    border-radius:20px;
+    transition:transform .3s ease-in-out;
+}
+.about div:first-child:hover
+{
+    transform:rotate(3deg);
+    text-shadow:4px gray;
+}
+.about div:nth-child(2)
+{
+    margin: 0 30px;
+    font-size:20px;
+    text-align:justify;
+    line-height:40px;
+}
+span
+{
+    color:red;
+    font-weight: bold;
+}
+.card
+{
+    margin-top:70px;
+    height:700px;
+    width:40%;
+    background-color:antiquewhite;
+    display:inline-block;
+    margin-left:70px;
+    border-radius:20px;
+}
+.card img
+{
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+.card ul
+{
+    font-size:20px;
+}
+
+
+
+
+.enquiry
+{
+    height:450px;
+    width:33%;
+    background-color: rgb(236, 233, 229);
+    margin:20px 70px;
+    border-radius:20px;
+    display:inline-block;
+    position:relative;
+    top:20px;
+
+}
+.enquiry-form
+{
+    padding-top:30px;
+    padding-left:30px;
+}
+
+
+.enquiry-form span
+{
+    font-size:20px;
+    color:rgb(31, 154, 154);
+}
+.query label
+{
+    display:block;
+    margin-top:10px;
+    color:rgb(61, 92, 149)
+}
+.query input
+{
+    border:none;
+}
+.query select
+{
+    border:none;
+}
+.query button
+{
+    position:relative;
+    left:30px;
+    font-size:15px;
+    height:35px;
+    color:rgb(47, 108, 108);
+    border:1px solid rgb(182, 206, 206);
+}
+.query button:hover
+{
+    background-color:white;
+}
+
+.work
+{
+    height:400px;
+    width:33%;
+    background-color: rgb(236, 233, 229);
+    margin:20px 100px;
+    border-radius:20px;
+    display:inline-block;
+    position:relative;
+    bottom:100px;
+}
+
+.workdiv
+{
+    padding-top:30px;
+    padding-left:30px;
+}
+.workdiv span
+{
+    font-size:20px;
+    color:rgb(31, 154, 154);
+}
+.workdiv label
+{
+    display:block;
+    margin-top:10px;
+    color:rgb(61, 92, 149)
+}
+.workdiv input
+{
+    border:none;
+}
+.workdiv select
+{
+    border:none;
+}
+.workdiv button
+{
+    position:relative;
+    left:30px;
+    font-size:15px;
+    height:35px;
+    color:rgb(47, 108, 108);
+     border:1px solid rgb(182, 206, 206);
+}
+.workdiv button:hover
+{
+    background-color:white;
+}
+
+.activities
+{
+  border:2px solid rgb(219, 238, 238);
+  max-width:100%;
+  height:150px;
+  border-collapse: collapse;
+}
+.activities th
+{
+    padding:20px;
+    margin:0;
+    border:2px solid rgb(219, 238, 238);
+    background-color:rgb(228, 208, 183);
+    width:33%;
+}
+.activities td
+{
+    padding:20px;
+    border:2px solid rgb(219, 238, 238);
+    background-color: rgb(228, 208, 183);
+    width:33%;
+}
+.activities ul
+{
+    margin:0;
+    padding:0;
+}
+.activities li
+{
+    list-style-type:number;
+    padding:5px;
+}
+.activities li:hover
+{
+    background-color: white;
+}
+
+
+.divback
+{
+    margin-top:30px;
+    margin-bottom:30px;
+    margin-left:900px;
+
+}
+.a
+{
+    text-decoration:none;
+    color:black;
+    border:2px solid grey;
+    padding:10px;
+    box-sizing: border-box;
+    border-radius:50px;
+}
+.a:hover
+{
+    background-color:grey;
+    color:white;
+}

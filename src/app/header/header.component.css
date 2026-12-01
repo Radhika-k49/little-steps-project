@@ -1,0 +1,88 @@
+.dd
+{  
+    height:150px;
+    /* background-color:blanchedalmond; */
+    width:100%;
+}
+.tagline
+{
+    display:block;
+    font-size:40px;
+    color:aqua;
+}
+.div1
+{
+  margin-left:20px;
+  margin-top:20px;
+  color:rgb(239, 176, 93);
+  display:inline-block;
+}
+.div2
+{
+    display:inline-block;
+    position:relative;
+    bottom:50px;
+}
+.nav
+{
+    list-style-type:none;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left:190px;
+}
+.nav li
+{
+   display:inline-block;
+   padding:0;
+   margin:20px;
+}
+.nav li>a
+{
+    display:block;
+    padding:0;
+    margin:0;
+    text-decoration:none;
+    color:black;
+}
+.nav li>a:hover 
+{
+    color:rgb(123, 116, 105);
+    
+}
+.dropdown-content
+{
+   display:none;
+   position:absolute;
+   /* background:#f9f9f9; */
+   /* min-width:160px; */
+   z-index:1;
+}
+.dropdown-content a
+{
+    text-decoration:none;
+    display:block;
+    color:rgb(88, 88, 68);
+    margin-top:10px;
+}
+.dropdown-content a:hover
+{
+    color:rgb(239, 176, 93);
+}
+li.dropbtn:hover .dropdown-content
+{
+    display:block;
+   
+}
+.nav li:last-child
+{
+   color:rgb(163, 115, 37)
+}
+button
+{
+    background-color:transparent;
+    border:none;
+    font-size:15px;
+}
+button:hover
+{
+    color:rgb(123, 116, 105);
+}

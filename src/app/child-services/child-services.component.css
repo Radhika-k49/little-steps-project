@@ -1,0 +1,73 @@
+.div1
+{
+    font-size:17px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left:40px;
+    margin-right:40px;
+    color:rgb(147, 96, 34);
+    text-align: justify;
+    margin-top:30px;
+}
+
+.services
+{
+    margin-left:120px;
+    border-spacing:40px;
+    margin-bottom:40px;
+}
+
+.services td
+{
+    background-color: rgb(228, 208, 183);
+    font-size:17px;
+    border-radius:20px;
+    height:200px;
+    width:350px;
+    box-sizing: border-box;
+    padding:0 30px 20px 30px;
+}
+
+.services td:hover
+{
+    transform: rotate(-4deg);
+    box-shadow:10px 10px 10px rgb(160, 42, 42);
+}
+
+.services td p:first-child
+{
+    font-size:20px;
+    font-weight: bold;
+    color:rgb(160, 42, 42)
+}
+
+
+.feedback>p
+{
+    margin:50px 40px 0;
+    font-size:20px;
+    color:maroon;
+    font-weight: bold;
+    
+}
+
+.review
+{
+    border-spacing: 30px;
+    margin:20px;
+}
+
+.review td
+{
+    text-align: justify;
+    background-color:rgb(164, 142, 85);
+    padding:20px;
+    border-radius: 20px;
+}
+
+.name
+{
+    font-size:17px;
+    font-weight: bold;
+    margin-top:40px;
+    margin-bottom:0;
+}

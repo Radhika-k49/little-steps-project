@@ -1,0 +1,27 @@
+.div
+{
+    padding:30px;
+    margin-top:20px;
+    background-color:rgb(227, 223, 204);
+    height:100px;
+    color:brown
+}
+.address
+{
+    float:left;
+    width:250px;
+    line-height:20px;
+
+}
+.contact
+{
+ float:right;
+ width:250px;
+}
+ul
+{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    line-height:20px;
+}

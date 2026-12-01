@@ -1,0 +1,125 @@
+img
+{
+    border:1px solid rgb(238, 238, 3);
+    border-radius:20px;
+    margin-left:220px;
+    Margin-top:30px;
+}
+
+.div1
+{
+    margin-top:50px;
+    margin-left:40px;
+    margin-right:40px;
+    font-size:18px;
+    color:rgb(147, 96, 34);
+}
+
+.feature
+{
+    font-weight:bold;
+    color:rgb(133, 1, 1);
+}
+
+.details
+{
+    margin-left:120px;
+    border-spacing:40px;
+    margin-bottom:40px;
+}
+
+.details td
+{
+    background-color: rgb(228, 208, 183);
+    font-size:17px;
+    border-radius:20px;
+    height:200px;
+    width:350px;
+    box-sizing: border-box;
+    padding:0 30px 20px 30px;
+}
+
+.details td:hover
+{
+    transform: rotate(-4deg);
+    box-shadow:10px 10px 10px rgb(160, 42, 42);
+}
+
+.details td p:first-child
+{
+    font-size:20px;
+    font-weight: bold;
+    color:rgb(160, 42, 42);
+}
+
+.bookdiv
+{
+   background-color:bisque;
+   border:1px solid black;
+   border-radius:20px;
+   margin:40px;
+   padding:40px;
+   font-size:18px;
+   color:rgb(116, 85, 7);
+   text-align: justify;
+}
+
+.bookdiv p
+{
+   margin-left:320px;
+   font-size:30px;
+   color:maroon;
+}
+
+.bookdiv a
+{
+      border:1px solid maroon;
+      padding:10px;
+      font-size:30px;
+      margin-left:370px;
+      border-radius:20px;
+      text-decoration:none;
+      color:rgb(215, 3, 3);
+      background-color:white;
+}
+
+.bookdiv a:hover
+{
+     color:maroon;
+     background-color: antiquewhite;
+}
+
+.jobdiv
+{
+   background-color:bisque;
+   border:1px solid black;
+   border-radius:20px;
+   margin:40px;
+   padding:40px;
+   text-align: justify;
+}
+
+.jobdiv p
+{
+   margin-left:50px;
+   font-size:30px;
+   color:maroon;
+}
+
+.jobdiv a
+{
+      border:1px solid maroon;
+      padding:10px;
+      font-size:30px;
+      margin-left:330px;
+      border-radius:20px;
+      text-decoration:none;
+      color:rgb(215, 3, 3);
+      background-color:white;
+}
+
+.jobdiv a:hover
+{
+     color:maroon;
+     background-color: antiquewhite;
+}
